@@ -22,7 +22,7 @@ const LOG_PREFIX = "[AuthConfig]";
 export const authConfig = {
     providers: [Keycloak({})],
     pages: {
-        signIn: "/auth",
+        signIn: "/api/auth/signin",
     },
     callbacks: {
         authorized({ auth, request: { nextUrl } }) {
